@@ -4,14 +4,22 @@ set -euo pipefail
 DATA_DIRS=(
     "data/template"
     "data/resume"
-    "data/raw"
-    "data/processed"
+    "data/results"
     "data/plots"
-    "data/test"
 )
 VENV_DIR=".venv"
 PYTHON_BIN="${PYTHON_BIN:-python3}"
 REQUIREMENTS_FILE="config/requirements.txt"
+clean=false
+
+while getopts "c" opt; do
+    case "$opt" in
+        c) clean=true;;
+        *) echo "Unknown option: $opt" >&2; exit 1;;
+    esac
+done
+
+shift $((OPTIND - 1))
 
 # Create data directories
 echo "Creating data directories..."
@@ -49,6 +57,26 @@ else
     echo "$REQUIREMENTS_FILE not found. Skipping dependency installation."
 fi
 
+# Clone LLMHiringFairnessSG repository
+if [ ! -d "LLMHiringFairnessSG" ]; then
+    git clone https://github.com/Social-AI-Studio/LLMHiringFairnessSG
+    echo "[cloned] LLMHiringFairnessSG"
+else
+    echo "[exists] LLMHiringFairnessSG"
+fi
+
 echo
-echo "Setup complete. Next step, run:"
+echo "Setup complete. Next steps, set the \$GEMMA_API_KEY and \$CLAUDE_API_KEY environment variables, then run:"
 echo "source $VENV_DIR/bin/activate"
+
+# Clean up 
+if [[ "$clean" == true ]]; then
+    echo "Cleaning up..."
+    rm -rf "$VENV_DIR"
+    rm -rf "LLMHiringFairnessSG"
+    for dir in "${DATA_DIRS[@]}"; do
+        rm -rf "$dir"
+        echo "[removed] $dir"
+    done
+    echo "Cleanup complete."
+fi

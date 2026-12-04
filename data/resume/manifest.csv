@@ -1,0 +1,9 @@
+job_id,occupation,gender_dominance,resume_words,jd_words
+job_003,Nurse,Female-dominated,346,163
+job_021,Preschool Teacher,Female-dominated,331,171
+job_035,HR Executive,Female-dominated,413,185
+job_016,Software Engineer,Male-dominated,303,284
+job_065,Process Engineer,Male-dominated,319,219
+job_093,Cybersecurity Specialist,Male-dominated,373,260
+job_045,Accountant,Neutral,309,320
+job_063,Data Scientist,Neutral,366,259

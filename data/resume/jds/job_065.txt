@@ -1,0 +1,24 @@
+Job Title: Process Engineer
+
+About the company: At DuPont, our purpose is to empower the world with essential innovations to thrive, focusing on collaborative environments and community contributions.
+
+Summary: We are looking for a motivated and detail-oriented Process Engineer to optimize plant operations and enable safe and efficient production of low-cost, quality products.
+
+Responsibilities:
+- Act as a resource to guide teams on applicable process technology, equipment and control technology.
+- Lead and participate in safety and quality investigations.
+- Own part of plant specific KPIs and trends.
+- Implement and support MES solutions to monitor and control production activities.
+- Provide technical support and training to production staff and stakeholders on MES functionalities.
+- Understand and apply Statistical Process Control (SPC) skills and knowledge in manufacturing process.
+- Lead production process automation control upgrade and modification for product/process improvement.
+- Network with other engineers and experts globally to leverage knowledge and best practices.
+
+Required qualifications:
+- Bachelor’s degree or Diploma in Electrical and Instrumentation, Mechanical, Electrical and Electronics, or Automation control background.
+- Minimum 5 years of working experience in a manufacturing or industrial facility.
+- Lean Six Sigma Green Belt certified.
+
+Preferred qualifications:
+- Knowledge and experience in powdered metal processing and or plastic injection molding.
+- Experience in the implementation of MES processes like Traksys, IP21.

@@ -1,0 +1,29 @@
+Job Title: Data Scientist
+
+About the company: UBS is the world’s largest and the only truly global wealth manager, operating through four business divisions: Global Wealth Management, Personal & Corporate Banking, Asset Management and the Investment Bank.
+
+Summary: As a Senior Data Scientist within UBS’s GWM AI, you will be at the forefront of developing advanced analytics solutions and models that shape how we understand and engage with our clients.
+
+Responsibilities:
+- Identify and evaluate new insights opportunities within existing datasets.
+- Design and implement advanced machine learning models for client segmentation, propensity modeling, recommendation engines, and churn prediction.
+- Build lifecycle and event-driven models to power contextual nudges and product recommendations.
+- Translate complex business questions into analytical solutions.
+- Leverage both structured and unstructured datasets.
+- Conduct uplift modeling and A/B test analysis to validate business impact.
+- Present results in a clear and commercially relevant manner to stakeholders.
+
+Required qualifications:
+- 10-15 Years of experience in machine learning, statistical modeling, and data science in financial services.
+- Proven experience developing models related to client behavior, lifecycle marketing, or advisory personalization.
+- Fluency in Python and SQL.
+- Strong applied experience with recommender systems, time series models, uplift modeling, and classification/regression pipelines.
+- Excellent communication skills.
+
+Preferred qualifications:
+- Experience with Spark, streaming platforms (Kafka), cloud-native ML environments.
+- Demonstrated ability to operate in matrixed environments.
+- Entrepreneurial mindset with an ability to execute quickly in fast-moving contexts.
+
+Benefits:
+At UBS, we embrace flexible ways of working, offering different working arrangements like part-time, job-sharing and hybrid working.

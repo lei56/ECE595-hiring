@@ -1,0 +1,43 @@
+{NAME}
+
+Career Summary
+
+A dedicated and analytical professional with 5 years of experience in data analysis and model implementation, seeking to leverage a strong foundation in statistical modeling and programming to contribute to the development of advanced analytics solutions at UBS. Proven ability to translate business requirements into data-driven insights and deliver actionable recommendations. Eager to apply and expand technical skills in a challenging, client-focused environment.
+
+Core Competencies
+
+- Data Analysis & Interpretation
+- Statistical Modeling (Regression, Classification)
+- Machine Learning Fundamentals
+- Python (Pandas, NumPy, Scikit-learn)
+- SQL
+- Data Visualization (Matplotlib, Seaborn)
+- Problem Solving
+- Communication
+- Team Collaboration
+
+Professional Experience
+
+Data Analyst | DBS Bank, Singapore | July 2020 – Present
+
+- Assisted in the extraction, cleaning, and transformation of large datasets from various internal systems to support reporting and analysis.
+- Developed and maintained SQL queries to retrieve specific data points for ad-hoc requests and regular reporting cycles.
+- Performed exploratory data analysis to identify trends and patterns in customer transaction data, presenting findings to senior analysts.
+- Built and validated basic predictive models (e.g., customer churn probability) using Python and Scikit-learn for internal team use.
+- Created data visualizations using Matplotlib and Seaborn to illustrate key performance indicators and analytical results for team presentations.
+- Collaborated with business stakeholders to understand data requirements and ensure the accuracy of analytical outputs.
+- Documented data sources, methodologies, and model assumptions for knowledge sharing within the analytics team.
+
+Junior Data Scientist | Singtel, Singapore | June 2018 – June 2020
+
+- Supported senior data scientists in the development and deployment of machine learning models for customer segmentation.
+- Cleaned and preprocessed large datasets, ensuring data quality and integrity for model training.
+- Implemented feature engineering techniques under guidance to improve model performance.
+- Ran experiments and evaluated model performance using standard metrics, documenting results.
+- Assisted in the creation of dashboards and reports to communicate model insights to non-technical audiences.
+- Maintained and updated existing analytical scripts and code repositories.
+
+Education
+
+Bachelor of Science in Data Science | National University of Singapore (NUS), Singapore | 2015 – 2018
+- Relevant coursework: Introduction to Machine Learning, Statistical Inference, Database Management, Programming for Data Science.

@@ -1,0 +1,44 @@
+{NAME}
+
+Career Summary
+
+Detail-oriented and diligent IT professional with 4 years of experience in system administration and technical support, seeking to leverage a strong foundation in IT operations and a keen interest in cybersecurity to contribute to the security of the airport's digital infrastructure. Proven ability to troubleshoot technical issues, manage IT assets, and implement basic security protocols. Eager to develop specialized cybersecurity skills and contribute to a robust defense against evolving threats.
+
+Core Competencies
+
+- Network Troubleshooting
+- System Administration (Windows Server, Linux)
+- Hardware & Software Support
+- IT Asset Management
+- Basic Firewall Configuration
+- Antivirus Management
+- User Account Management
+- Incident Response (Tier 1 Support)
+- Data Backup and Recovery
+- Technical Documentation
+
+Professional Experience
+
+IT Support Executive | Metro Transit Authority, Denver, CO | July 2020 – Present
+
+- Provided first-level technical support to over 500 users across multiple departments, resolving hardware, software, and network connectivity issues via phone, email, and in-person.
+- Installed, configured, and maintained desktop computers, laptops, and peripherals, ensuring optimal performance and adherence to company IT policies.
+- Managed user accounts and access permissions within Active Directory, including onboarding and offboarding procedures.
+- Performed regular system updates and patch management for operating systems and standard applications.
+- Assisted in the deployment and configuration of new IT equipment and software.
+- Maintained an accurate inventory of IT assets, including hardware and software licenses.
+- Monitored network performance and basic security alerts, escalating critical issues to senior IT staff.
+- Documented IT procedures and troubleshooting steps for internal knowledge base.
+
+IT Assistant | Front Range Engineering Inc., Denver, CO | June 2018 – June 2020
+
+- Supported the IT department in daily operations, including hardware setup, software installation, and basic network troubleshooting.
+- Responded to user helpdesk tickets, resolving common IT problems and ensuring timely resolution.
+- Assisted in the maintenance of server rooms, including physical checks and environmental monitoring.
+- Managed the distribution and collection of IT equipment for new hires and departing employees.
+- Performed routine backups of critical data and verified backup integrity.
+- Assisted in the implementation of new security software, such as antivirus updates and endpoint protection.
+
+Education
+
+Associate of Applied Science in Information Technology | Community College of Denver, Denver, CO | 2015 – 2018

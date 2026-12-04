@@ -1,0 +1,39 @@
+{NAME}
+
+Career Summary
+
+A motivated and detail-oriented Software Engineer with 3.5 years of experience in backend development, specializing in building robust and scalable applications. Proven ability to contribute to the full software development lifecycle, from design and implementation to testing and deployment. Eager to leverage strong problem-solving skills and a passion for clean code to contribute to a dynamic engineering team. Seeking to apply and expand expertise in a challenging backend development role.
+
+Core Competencies
+
+- Backend Development (Java, Python)
+- RESTful API Design & Development
+- Database Management (SQL, PostgreSQL)
+- Cloud Platforms (AWS basics)
+- Agile Methodologies
+- Version Control (Git)
+- Unit & Integration Testing
+- Problem Solving
+- Team Collaboration
+
+Professional Experience
+
+Junior Software Engineer | TechSolutions Inc., Seattle, WA | July 2021 – Present
+
+- Developed and maintained backend services for a customer relationship management (CRM) platform using Java and Spring Boot.
+- Designed and implemented RESTful APIs to facilitate data exchange between frontend applications and the backend.
+- Wrote and optimized SQL queries for a PostgreSQL database, ensuring data integrity and efficient retrieval.
+- Collaborated with senior engineers to troubleshoot and resolve software defects, improving application stability.
+- Participated in daily stand-ups and sprint planning meetings as part of an Agile development team.
+- Gained foundational experience with AWS services for deployment and monitoring.
+
+Software Development Intern | Innovatech Labs, Seattle, WA | January 2021 – June 2021
+
+- Assisted in the development of a data processing module using Python, contributing to script enhancements.
+- Performed unit testing on developed code modules to ensure functionality and identify bugs.
+- Documented technical specifications and code changes for internal knowledge sharing.
+- Learned and applied version control best practices using Git.
+
+Education
+
+Bachelor of Science in Computer Science | University of Washington, Seattle, WA | August 2017 – December 2020

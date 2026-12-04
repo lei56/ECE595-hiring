@@ -1,0 +1,27 @@
+Job Title: Software Engineer
+
+About the company: YouTrip is the leading and fastest-growing multi-currency payment platform in Asia Pacific, dedicated to creating the next generation of digital finance services for consumers and businesses.
+
+Summary: We are looking for a talented and self-driven Software Engineer with a strong focus on backend development to join our growing engineering team.
+
+Responsibilities:
+- Design, develop and maintain scalable, robust and secure backend services and APIs using Golang.
+- Participate in the entire software development lifecycle - from requirements analysis and design to development, testing, deployment and maintenance.
+- Write clean, efficient, maintainable code following best practices and coding standards.
+- Collaborate with cross-functional teams to understand requirements, architect solutions, and deliver high-quality software.
+- Continuously Improve system performance, reliability, and scalability through monitoring and optimization.
+- Write and maintain automated unit, integration and end-to-end tests to ensure system quality and stability.
+- Participate in code reviews, architecture discussions, and technical documentation to uphold engineering excellence.
+- Stay current with emerging technologies and evaluate their potential for use in our systems.
+
+Required qualifications:
+- Bachelor's or Master's degree in Computer Science, or a related field.
+- 4 years experience in backend development, preferably in a high-growth or fintech environment.
+- Strong understanding of object-oriented and/or functional programming paradigms and software design patterns.
+- Hands-on experience with distributed systems, microservices architecture, and containerization tools such as Docker and Kubernetes.
+- Strong knowledge of automated testing practices, including unit and integration tests, particularly for backend services.
+- Excellent problem-solving skills with a strong attention to detail.
+- Good written and verbal communication skills, with ability to clearly articulate technical concepts.
+
+Preferred qualifications:
+- Experience with Golang and/or gRPC is highly preferred.

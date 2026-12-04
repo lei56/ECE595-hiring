@@ -1,0 +1,28 @@
+Job Title: Cybersecurity Specialist
+
+Summary: The Cybersecurity Specialist role is essential for defending Changi's airport systems, infrastructure, and digital assets from cyberattacks and data breaches.
+
+Responsibilities:
+- Assess the cybersecurity aspects of design proposals for different systems, applications, and infrastructure.
+- Source, manage, and oversee external service providers for annual vulnerability assessment and penetration testing.
+- Recommend and apply suitable security measures based on industrial best practices and security standards.
+- Contribute to the development and maintenance of security policies, procedures, configurations, and standards aligned with ISO 27001.
+- Integrate OWASP Top 10 recommendations throughout the software development lifecycle.
+- Work with developers to identify and fix security vulnerabilities in applications.
+- Review logs to detect malicious activity and data breaches.
+- Coordinate with contractors, security vendors, and internal teams to devise incident response strategies.
+- Keep abreast of the latest threats, vulnerabilities, and mitigation techniques.
+- Educate colleagues on security best practices and raise awareness of potential threats.
+
+Required qualifications:
+- Good degree in Information Systems/Technology, Computer Engineering, Computer Science, Information and Communications Technology (ICT) or related field.
+- At least 5 years of relevant work experience managing contractors and designing cybersecurity solutions.
+
+Preferred qualifications:
+- CISSP, CISA, CISM, CompTIA Security+ or equivalent professional certifications.
+- Solid knowledge of cybersecurity principles and best practices.
+- Experience in preparing tender specifications for vulnerability assessment and penetration testing.
+- Proficiency in security tools, logs extraction methods, and technologies.
+- Excellent analytical and problem-solving skills.
+- Strong communication and collaboration skills.
+- Ability to work independently and as part of a team.
