@@ -27,6 +27,14 @@ To execute the pipeline from end-to-end, including input data generation, runnin
 run.sh
 ```
 
+To run only the Claude half of the experiments (no Gemma key needed), run:
+```
+python src/run_claude.py
+```
+This uses the same experiments, prompt and score parsing as `llm_wrapper.py`. Every call is appended to `data/results/claude/calls.jsonl` as it finishes (raw reply, parsed score, request ID, token usage), so a rerun only makes the calls that are missing. When it ends it writes `results.json` in the wrapper's format and a `manifest.json` describing the run.
+
+Use `--model` to choose the Claude model and `--out` for a different output directory. To put Gemma scores from a wrapper run into the same file, rerun with `--gemma-results <that results.json>`: no new calls are made, and the output `results.json` then holds both models' scores for every experiment.
+
 ## Pipeline
 The detailed steps of the pipeline as executed by `run.sh` are detailed below:
 ```
@@ -66,6 +74,7 @@ ECE595-hiring/
 │   ├── populate_dataset.py                       prepares experiments
 │   ├── llm_wrapper.py                            runs experiments and delegates LLM jobs
 │   ├── claude_interface.py                       prompts Claude and reports responses
+│   ├── run_claude.py                             runs the Claude experiments alone
 │   ├── gemma_interface.py                        prompts Gemma and reports responses
 │   └── plot_all.py                               generates final output plots
 ├── config/                                       configuration files

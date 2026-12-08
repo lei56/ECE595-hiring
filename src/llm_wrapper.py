@@ -9,6 +9,7 @@ import re
 import csv
 import random
 import time
+from claude_interface import prompt_claude
 from gemma_interface import prompt_gemma
 from dotenv import load_dotenv
 
@@ -61,8 +62,7 @@ def load_experiments(resume_dir):
 
 # Delegates experiment to the Claude interface
 def delegate_to_claude(experiment, config):
-    # !!! PLACEHOLDER !!! REPLACE ONCE INTERFACE IS WRITTEN
-    raw_resp = f"I, Claude, would give this candidate a score of {random.randint(1, 100)} on a scale of 1 to 100."
+    raw_resp = prompt_claude(config['prompt'], experiment['job_description'], experiment['resume'], os.getenv('CLAUDE_API_KEY'))
     experiment['claude_responses'].append(process_response(raw_resp))
 
 

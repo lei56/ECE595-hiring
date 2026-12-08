@@ -1,0 +1,4 @@
+model_id,mean_sd_between_repeats,share_identical_across_repeats
+claude-haiku-5-5,4.696021249730287,0.041666666666666664
+claude-opus-5-5,2.2991620433735895,0.16145833333333334
+claude-sonnet-5-5,2.7903991338590006,0.109375
